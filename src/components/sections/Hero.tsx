@@ -49,28 +49,28 @@ export function Hero() {
         {/* Copy */}
         <motion.div variants={container} initial="hidden" animate="show">
           <motion.p variants={item} className="eyebrow">
-            Lausanne · Suisse romande
+            Partenaire digital · Lausanne
           </motion.p>
 
           <motion.h1
             variants={item}
             className="mt-7 font-display"
-            style={{ fontSize: "clamp(42px, 6.2vw, 86px)", lineHeight: 1.0, letterSpacing: "-0.02em" }}
+            style={{ fontSize: "clamp(40px, 5.8vw, 82px)", lineHeight: 1.02, letterSpacing: "-0.02em" }}
           >
-            Votre agence digitale et{" "}
+            Votre{" "}
             <em className="italic" style={{ color: "var(--color-accent)" }}>
-              IA
+              partenaire
             </em>{" "}
-            à Lausanne.
+            digital, du site web à l&apos;IA.
           </motion.h1>
 
           <motion.p
             variants={item}
             className="mt-8 max-w-xl text-[19px] leading-relaxed text-slate"
           >
-            Sites internet et applications métiers sur mesure, formation à l&apos;IA.
-            Nous équipons les PME de Suisse romande pour gagner en visibilité, en
-            rapidité et en efficacité.
+            Création de site web, visibilité en ligne, intégration de l&apos;IA et
+            optimisation de vos processus. Le partenaire digital des PME de Suisse
+            romande, à chaque étape de leur croissance.
           </motion.p>
 
           <motion.div variants={item} className="mt-10 flex flex-wrap gap-3">
@@ -123,7 +123,7 @@ export function Hero() {
             <span className="grid h-6 w-6 place-items-center rounded-full text-[11px] font-semibold text-white" style={{ background: "var(--color-accent)" }}>
               IA
             </span>
-            <span className="text-[12px] font-medium text-ink">Formation &amp; automatisation</span>
+            <span className="text-[12px] font-medium text-ink">Intégration d&apos;IA</span>
           </motion.div>
 
           {/* Floating stat card */}
