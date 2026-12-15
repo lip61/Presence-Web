@@ -15,8 +15,8 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-10 sm:gap-16">
-            <nav aria-label="Navigation du pied de page" className="flex flex-col gap-3">
+          <div className="grid grid-cols-2 gap-6 sm:gap-16">
+            <nav aria-label="Navigation du pied de page" className="flex min-w-0 flex-col gap-3">
               <p className="text-[13px] font-semibold uppercase tracking-wider text-ash">Navigation</p>
               {site.nav.map((item) => (
                 <Link key={item.href} href={item.href} className="text-[15px] text-slate transition-colors hover:text-ink">
@@ -25,13 +25,13 @@ export function Footer() {
               ))}
             </nav>
 
-            <div className="flex flex-col gap-3">
+            <div className="flex min-w-0 flex-col gap-3">
               <p className="text-[13px] font-semibold uppercase tracking-wider text-ash">Contact</p>
-              <a href={`mailto:${site.email}`} className="text-[15px] text-slate transition-colors hover:text-ink">
+              <a href={`mailto:${site.email}`} className="text-[15px] break-words text-slate transition-colors hover:text-ink">
                 {site.email}
               </a>
               <p className="text-[15px] text-slate">{site.city}, {site.region}</p>
-              <div className="mt-2 flex gap-4">
+              <div className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
                 <a href={site.socials.linkedin} className="text-[15px] text-slate transition-colors hover:text-ink" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href={site.socials.instagram} className="text-[15px] text-slate transition-colors hover:text-ink" target="_blank" rel="noopener noreferrer">Instagram</a>
                 <a href={site.socials.facebook} className="text-[15px] text-slate transition-colors hover:text-ink" target="_blank" rel="noopener noreferrer">Facebook</a>
