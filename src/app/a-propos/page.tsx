@@ -3,9 +3,9 @@ import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "À propos : une agence digitale et IA à Lausanne",
+  title: "À propos : votre partenaire digital à Lausanne",
   description:
-    "Présence Web est une agence digitale et IA à Lausanne au service des PME de Suisse romande. Comprendre, construire, transmettre.",
+    "Présence Web, le partenaire digital des PME de Suisse romande : site web, visibilité, intégration de l'IA et optimisation des processus. Comprendre, construire, transmettre.",
   alternates: { canonical: "/a-propos" },
 };
 
@@ -39,9 +39,10 @@ export default function APropos() {
               , à Lausanne.
             </h1>
             <p className="mt-8 max-w-2xl text-[20px] leading-relaxed text-slate">
-              Présence Web, c&apos;est une petite équipe d&apos;associés qui aident les PME,
-              les indépendants et les associations de Suisse romande à gagner en
-              visibilité, en rapidité et en efficacité, grâce au web et à l&apos;IA.
+              Présence Web, c&apos;est le partenaire digital des PME, des indépendants et
+              des associations de Suisse romande. Une petite équipe d&apos;associés qui
+              vous aide à gagner en visibilité, en rapidité et en efficacité, grâce au
+              web et à l&apos;IA.
             </p>
           </Reveal>
         </div>

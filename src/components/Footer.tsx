@@ -10,8 +10,8 @@ export function Footer() {
           <div className="max-w-sm">
             <Logo />
             <p className="mt-5 text-[15px] leading-relaxed text-slate">
-              Agence digitale et IA à Lausanne. Nous équipons les PME de Suisse romande :
-              sites internet, applications métiers et formation à l&apos;IA.
+              Le partenaire digital des PME de Suisse romande : site web, visibilité en
+              ligne, intégration de l&apos;IA et optimisation des processus.
             </p>
           </div>
 
