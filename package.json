@@ -9,9 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "geist": "^1.10.0",
+    "gray-matter": "^4.0.3",
+    "motion": "^15.0.2",
     "next": "16.5.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
