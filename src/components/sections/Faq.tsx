@@ -39,7 +39,7 @@ export function Faq() {
       <div className="mx-auto max-w-[1200px] px-6 py-24 md:py-32">
         <Reveal>
           <p className="eyebrow">FAQ</p>
-          <h2 className="mt-5 max-w-2xl font-display font-bold" style={{ fontSize: "clamp(34px, 4.6vw, 58px)", letterSpacing: "-0.04em" }}>
+          <h2 className="mt-6 max-w-2xl font-display" style={{ fontSize: "clamp(34px, 4.8vw, 60px)", letterSpacing: "-0.02em", lineHeight: 1.04 }}>
             Questions fréquentes sur votre projet web
           </h2>
         </Reveal>

@@ -18,7 +18,7 @@ export default function BlogIndex() {
       <div className="mx-auto max-w-[1200px] px-6 py-20 md:py-28">
         <Reveal>
           <p className="eyebrow">Le blog</p>
-          <h1 className="mt-5 max-w-3xl font-display font-extrabold" style={{ fontSize: "clamp(40px, 6vw, 80px)", letterSpacing: "-0.045em", lineHeight: 0.98 }}>
+          <h1 className="mt-6 max-w-3xl font-display" style={{ fontSize: "clamp(40px, 6vw, 80px)", letterSpacing: "-0.02em", lineHeight: 1.02 }}>
             Marketing digital et IA, expliqués simplement
           </h1>
           <p className="mt-6 max-w-xl text-[18px] leading-relaxed text-slate">
@@ -39,7 +39,7 @@ export default function BlogIndex() {
                     <span aria-hidden="true">·</span>
                     <span>{post.readingTime}</span>
                   </div>
-                  <h2 className="mt-3 font-display text-[28px] font-bold leading-tight transition-colors group-hover:text-accent" style={{ letterSpacing: "-0.03em" }}>
+                  <h2 className="mt-3 font-display text-[28px] leading-tight transition-colors group-hover:text-accent" style={{ letterSpacing: "-0.015em" }}>
                     {post.title}
                   </h2>
                   <p className="mt-3 max-w-prose text-[16px] leading-relaxed text-slate">{post.excerpt}</p>

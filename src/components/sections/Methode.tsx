@@ -20,12 +20,15 @@ const steps = [
 
 export function Methode() {
   return (
-    <section id="methode" className="scroll-mt-24 border-t border-line bg-fog">
+    <section id="methode" className="scroll-mt-24 border-t border-line bg-sand">
       <div className="mx-auto max-w-[1200px] px-6 py-24 md:py-32">
         <Reveal>
           <p className="eyebrow">Notre méthode</p>
-          <h2 className="mt-5 max-w-2xl font-display font-bold" style={{ fontSize: "clamp(34px, 4.6vw, 58px)", letterSpacing: "-0.04em" }}>
-            Comprendre. Construire. Transmettre.
+          <h2 className="mt-6 max-w-2xl font-display" style={{ fontSize: "clamp(34px, 4.8vw, 60px)", letterSpacing: "-0.02em", lineHeight: 1.04 }}>
+            Comprendre. Construire.{" "}
+            <em className="italic" style={{ color: "var(--color-accent)" }}>
+              Transmettre.
+            </em>
           </h2>
           <p className="mt-6 max-w-xl text-[18px] leading-relaxed text-slate">
             Pas de jargon ni de surprise. Vous savez à chaque étape ce qui se passe et ce que ça coûte.
@@ -35,9 +38,9 @@ export function Methode() {
         <ol className="mt-16 grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-10">
           {steps.map((s, i) => (
             <Reveal key={s.n} delay={i * 0.1}>
-              <li className="flex flex-col gap-3.5 border-t-2 border-ink pt-6">
-                <span className="font-display text-[16px] font-extrabold text-accent">{s.n}</span>
-                <h3 className="font-display text-[30px] font-bold leading-tight" style={{ letterSpacing: "-0.03em" }}>
+              <li className="flex flex-col gap-3.5 border-t border-ink pt-6">
+                <span className="font-mono text-[13px] font-medium text-accent">{s.n}</span>
+                <h3 className="font-display text-[32px] leading-tight" style={{ letterSpacing: "-0.015em" }}>
                   {s.title}
                 </h3>
                 <p className="text-[17px] leading-relaxed text-slate">{s.text}</p>

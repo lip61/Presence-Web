@@ -36,12 +36,16 @@ export function ContactSection() {
   const labelClass = "flex flex-col gap-2 text-[14px] font-medium text-ink";
 
   return (
-    <section id="contact" className="scroll-mt-24" style={{ background: "rgba(212,1,82,0.06)" }}>
+    <section id="contact" className="scroll-mt-24 border-t border-line" style={{ background: "var(--color-wash)" }}>
       <div className="mx-auto grid max-w-[1200px] grid-cols-1 gap-12 px-6 py-24 md:grid-cols-2 md:gap-16 md:py-32">
         <div className="flex flex-col gap-5">
           <p className="eyebrow">Contact</p>
-          <h2 className="font-display font-bold" style={{ fontSize: "clamp(38px, 5vw, 64px)", letterSpacing: "-0.045em" }}>
-            Un projet en tête ?
+          <h2 className="font-display" style={{ fontSize: "clamp(40px, 5.2vw, 68px)", letterSpacing: "-0.02em", lineHeight: 1.02 }}>
+            Un projet en{" "}
+            <em className="italic" style={{ color: "var(--color-accent)" }}>
+              tête
+            </em>{" "}
+            ?
           </h2>
           <p className="max-w-md text-[18px] leading-relaxed text-slate">
             Parlez-nous de votre activité. On revient vers vous avec une première

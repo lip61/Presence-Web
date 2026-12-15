@@ -84,7 +84,7 @@ export function Header() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="border-b border-line py-4 font-display text-2xl font-semibold"
+                className="border-b border-line py-4 font-display text-3xl"
               >
                 {item.label}
               </Link>

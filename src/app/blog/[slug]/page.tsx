@@ -68,7 +68,7 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
           )}
         </div>
 
-        <h1 className="mt-4 font-display font-extrabold" style={{ fontSize: "clamp(34px, 5vw, 60px)", letterSpacing: "-0.04em", lineHeight: 1 }}>
+        <h1 className="mt-4 font-display" style={{ fontSize: "clamp(34px, 5vw, 60px)", letterSpacing: "-0.02em", lineHeight: 1.03 }}>
           {post.title}
         </h1>
         <p className="mt-6 text-[20px] leading-relaxed text-slate">{post.excerpt}</p>
@@ -78,7 +78,7 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
         </div>
 
         <div className="mt-16 rounded-[24px] border border-line bg-fog p-8">
-          <h2 className="font-display text-[26px] font-bold" style={{ letterSpacing: "-0.03em" }}>
+          <h2 className="font-display text-[26px]" style={{ letterSpacing: "-0.015em" }}>
             Un projet ou une question ?
           </h2>
           <p className="mt-3 text-[16px] leading-relaxed text-slate">
