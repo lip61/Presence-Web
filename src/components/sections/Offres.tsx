@@ -29,7 +29,7 @@ const offres: Offre[] = [
   },
   {
     n: "03",
-    title: "Formation digitale et IA pour PME",
+    title: "Formation digitale et IA pour PME et indépendants",
     text: "Un bon outil ne sert à rien si personne ne s'en sert. On forme vos équipes pour qu'elles deviennent autonomes.",
     tags: ["Sur place ou à distance", "Vos cas réels", "IA au quotidien"],
     image: "/images/services/formation.jpg",
@@ -48,18 +48,13 @@ export function Offres() {
               Création de sites, applications métiers et formation digitale
             </h2>
           </Reveal>
-          <Reveal delay={0.1} className="max-w-xs">
-            <p className="text-[17px] leading-relaxed text-slate">
-              Choisissez ce dont vous avez besoin, ou combinez les trois. On s&apos;occupe du reste.
-            </p>
-          </Reveal>
         </div>
 
         <div className="mt-16 grid grid-cols-1 gap-5 md:grid-cols-3">
           {offres.map((o, i) => (
             <Reveal key={o.n} delay={i * 0.08}>
               <article className="flex h-full flex-col overflow-hidden rounded-[24px] border border-line bg-fog transition-all duration-300 hover:-translate-y-1 hover:border-ink/15 hover:shadow-soft">
-                <div className="relative h-36 w-full overflow-hidden">
+                <div className="relative h-48 w-full overflow-hidden">
                   <img
                     src={o.image}
                     alt={o.alt}
@@ -70,8 +65,8 @@ export function Offres() {
                     {o.n} / 03
                   </span>
                 </div>
-                <div className="flex flex-1 flex-col p-6">
-                  <h3 className="font-display text-[29px] leading-[1.1]" style={{ letterSpacing: "-0.015em" }}>
+                <div className="flex flex-1 flex-col px-6 pb-6 pt-8">
+                  <h3 className="font-display text-[29px] leading-[1.1]" style={{ letterSpacing: "0.01em" }}>
                     {o.title}
                   </h3>
                   <p className="mt-3 text-[16px] leading-relaxed text-slate">{o.text}</p>
