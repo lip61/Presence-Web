@@ -19,6 +19,9 @@ const clients = [
   { name: "Women in Action Worldwide", file: "women-action-worldwide" },
 ];
 
+// Duplicated once so the CSS marquee can loop seamlessly.
+const marqueeClients = [...clients, ...clients];
+
 const temoignages = [
   {
     quote:
@@ -36,7 +39,7 @@ const temoignages = [
 
 export function References() {
   return (
-    <section id="references" className="scroll-mt-24 border-t border-line bg-fog">
+    <section id="references" className="scroll-mt-24 overflow-hidden border-t border-line bg-fog">
       <div className="mx-auto max-w-[1200px] px-6 py-24 md:py-32">
         <Reveal>
           <p className="eyebrow">Références</p>
@@ -48,26 +51,39 @@ export function References() {
             en Suisse romande
           </h2>
         </Reveal>
+      </div>
 
-        <Reveal delay={0.1}>
-          <ul className="mt-14 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
-            {clients.map((c) => (
+      {/* Logo carousel (full-bleed, auto-scrolling, pauses on hover) */}
+      <Reveal delay={0.1}>
+        <div
+          className="marquee relative pb-24 md:pb-32"
+          style={{
+            maskImage:
+              "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)",
+            WebkitMaskImage:
+              "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)",
+          }}
+        >
+          <ul className="marquee-track items-center">
+            {marqueeClients.map((c, i) => (
               <li
-                key={c.file}
-                className="flex h-24 items-center justify-center rounded-[16px] border border-line bg-paper px-5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-soft"
+                key={`${c.file}-${i}`}
+                aria-hidden={i >= clients.length ? true : undefined}
+                className="mr-5 flex h-28 w-60 shrink-0 items-center justify-center rounded-[18px] border border-line bg-paper px-6 shadow-[0_1px_2px_rgba(28,27,25,0.03)]"
               >
                 <img
                   src={`/images/clients/${c.file}.svg`}
                   alt={`Logo ${c.name}`}
-                  loading="lazy"
-                  className="max-h-12 w-auto max-w-full object-contain opacity-90 transition-opacity duration-300 hover:opacity-100"
+                  className="max-h-16 w-auto max-w-full object-contain"
                 />
               </li>
             ))}
           </ul>
-        </Reveal>
+        </div>
+      </Reveal>
 
-        <div className="mt-20 grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-6">
+      <div className="mx-auto max-w-[1200px] px-6 pb-24 md:pb-32">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-2 md:gap-6">
           {temoignages.map((t, i) => (
             <Reveal key={t.name} delay={i * 0.1}>
               <figure className="flex h-full flex-col gap-6 rounded-[24px] border border-line bg-paper p-8">
