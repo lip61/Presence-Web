@@ -24,11 +24,13 @@ export function Hero() {
     <section className="relative isolate overflow-hidden border-b border-line">
       {/* Background photo */}
       <div aria-hidden="true" className="absolute inset-0 -z-10">
-        <img
-          src="/images/hero.jpg"
-          alt=""
-          className="h-full w-full object-cover"
-          style={{ objectPosition: "72% 52%" }}
+        <div
+          className="absolute inset-0 bg-no-repeat"
+          style={{
+            backgroundImage: "url(/images/hero.jpg)",
+            backgroundSize: "175%",
+            backgroundPosition: "10% 82%",
+          }}
         />
         {/* Paper gradient for text legibility (left to right) */}
         <div
