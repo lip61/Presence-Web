@@ -69,12 +69,12 @@ export function References() {
               <li
                 key={`${c.file}-${i}`}
                 aria-hidden={i >= clients.length ? true : undefined}
-                className="mr-5 flex h-28 w-60 shrink-0 items-center justify-center rounded-[18px] border border-line bg-paper px-6 shadow-[0_1px_2px_rgba(28,27,25,0.03)]"
+                className="mr-5 flex h-32 w-56 shrink-0 items-center justify-center rounded-[18px] border border-line bg-paper px-6 py-4 shadow-[0_1px_2px_rgba(28,27,25,0.03)]"
               >
                 <img
                   src={`/images/clients/${c.file}.svg`}
                   alt={`Logo ${c.name}`}
-                  className="max-h-16 w-auto max-w-full object-contain"
+                  className="h-full w-full object-contain"
                 />
               </li>
             ))}
