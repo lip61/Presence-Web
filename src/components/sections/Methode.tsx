@@ -23,11 +23,11 @@ export function Methode() {
     <section id="methode" className="scroll-mt-24 border-t border-line bg-sand">
       <div className="mx-auto max-w-[1200px] px-6 py-24 md:py-32">
         <Reveal>
-          <p className="eyebrow">Notre méthode</p>
+          <p className="eyebrow">Méthode</p>
           <h2 className="mt-6 max-w-2xl font-display" style={{ fontSize: "clamp(34px, 4.8vw, 60px)", letterSpacing: "-0.02em", lineHeight: 1.04 }}>
-            Comprendre. Construire.{" "}
+            Notre méthode pour votre projet web, en{" "}
             <em className="italic" style={{ color: "var(--color-accent)" }}>
-              Transmettre.
+              trois étapes
             </em>
           </h2>
           <p className="mt-6 max-w-xl text-[18px] leading-relaxed text-slate">
