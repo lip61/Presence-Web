@@ -59,7 +59,7 @@ export function Offres() {
           {offres.map((o, i) => (
             <Reveal key={o.n} delay={i * 0.08}>
               <article className="flex h-full flex-col overflow-hidden rounded-[24px] border border-line bg-fog transition-all duration-300 hover:-translate-y-1 hover:border-ink/15 hover:shadow-soft">
-                <div className="relative h-48 w-full overflow-hidden">
+                <div className="relative h-36 w-full overflow-hidden">
                   <img
                     src={o.image}
                     alt={o.alt}
@@ -71,7 +71,7 @@ export function Offres() {
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-6">
-                  <h3 className="font-display text-[26px] leading-tight" style={{ letterSpacing: "-0.015em" }}>
+                  <h3 className="font-display text-[29px] leading-[1.1]" style={{ letterSpacing: "-0.015em" }}>
                     {o.title}
                   </h3>
                   <p className="mt-3 text-[16px] leading-relaxed text-slate">{o.text}</p>
